@@ -1,0 +1,3 @@
+# Android SDK路径配置
+# 本文件不会被提交到Git，请复制为local.properties并配置您的SDK路径
+# sdk.dir=YOUR_ANDROID_SDK_PATH

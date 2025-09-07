@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // 高德地图仓库
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+}
+
+rootProject.name = "超人水印相机"
+include ':app'
